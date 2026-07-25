@@ -136,8 +136,8 @@ AWS was built as a lightweight full-stack application.
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/taranprits2/AWS-Artists-With-Soul-.git
-cd AWS-Artists-With-Soul-
+git clone https://github.com/PS12007/Artists-with-souls---AWS.git
+cd Artists-with-souls---AWS
 ```
 
 ---
@@ -203,11 +203,11 @@ python poison_engine.py my_artwork.jpg --epsilon 0.01 --output protected.png
 
 ---
 
-# What We Learned
+# What I Learned
 
 Building AWS highlighted how fragile modern deep learning systems can be. Even highly capable vision models are vulnerable to extremely small, carefully structured perturbations.
 
-We also learned the importance of optimization when deploying ML systems on consumer hardware. Designing around lower-resolution adversarial passes made real-time processing practical without sacrificing meaningful attack strength.
+I also learned the importance of optimization when deploying ML systems on consumer hardware. Designing around lower-resolution adversarial passes made real-time processing practical without sacrificing meaningful attack strength.
 
 ---
 
